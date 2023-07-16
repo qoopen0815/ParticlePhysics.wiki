@@ -1,2 +1,2 @@
-- Home
-- Getting Started
+- [Home](https://github.com/qoopen0815/ParticlePhysics/wiki)
+- [Getting Started](https://github.com/qoopen0815/ParticlePhysics/wiki/Getting-Started)
